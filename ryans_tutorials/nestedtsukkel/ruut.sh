@@ -14,6 +14,5 @@ if [ $counter -eq 1 ] || [ $counter -eq $kylg ]; then
 fi
 	((counter++))
 	counter2=1
-        done
 	echo
 done
