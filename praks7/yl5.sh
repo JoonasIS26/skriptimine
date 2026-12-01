@@ -1,5 +1,7 @@
 #!/bin/bash
 
+#Skirpt, kus esimene rida algab o tähega ning kahaneb senikaua kuni on ainult tärnid
+
 echo -n "Sisesta ridade arv: "
 read rida
 
