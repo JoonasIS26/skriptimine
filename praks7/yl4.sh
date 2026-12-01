@@ -7,6 +7,8 @@ read rida
 
 for (( i = 1; i <= $rida; i++ ))
 do
+	reanumber=$(( $reanumber + 1))
+	echo -n "$reanumber. "
 	for (( j = 1; j <= $i; j++))
 	do
 		echo -n "* "
